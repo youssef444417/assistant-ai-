@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# OS / IDE
+.DS_Store
+
+# Frontend build output
+frontend/dist/
+
+backend/data/*.db
+backend/storage/pdfs/*
+backend/storage/proposals/*
+backend/storage/uploads/*
+!backend/storage/pdfs/.gitkeep
+!backend/storage/proposals/.gitkeep
+!backend/storage/uploads/.gitkeep

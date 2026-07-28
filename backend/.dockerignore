@@ -1,0 +1,17 @@
+.venv
+venv
+__pycache__
+*.py[cod]
+*$py.class
+.pytest_cache
+*.egg-info
+node_modules
+.git
+.env
+.env.local
+
+# Runtime artifacts (persisted via compose volumes instead)
+data/*.db
+storage/pdfs/*
+storage/proposals/*
+storage/uploads/*

@@ -1,0 +1,123 @@
+.user-management-page {
+  padding: 1.75rem 2rem;
+}
+
+.user-management-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.user-management-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.user-management-error {
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  background: var(--error-bg, #fdf8f8);
+  border: 1px solid var(--error-border, #e4caca);
+  color: var(--error-text, #7a3333);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.user-management-empty {
+  color: #64748b;
+}
+
+.user-management-table-wrap {
+  overflow-x: auto;
+}
+
+.user-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.user-modal {
+  width: min(100%, 28rem);
+  padding: 1.5rem;
+}
+
+.user-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.user-modal-header h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.user-modal-close {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.user-modal-close:hover:not(:disabled) {
+  color: #0f172a;
+}
+
+.user-create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.user-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  color: #334155;
+}
+
+.user-form-field span {
+  font-weight: 600;
+}
+
+.user-form-field input,
+.user-form-field select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border, #cbd5e1);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--text, #0f172a);
+  background: var(--surface, #fff);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-form-field input:focus-visible,
+.user-form-field select:focus-visible {
+  outline: none;
+  border-color: var(--primary, #0f4c81);
+  box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.12);
+}
+
+.user-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}

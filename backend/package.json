@@ -1,0 +1,9 @@
+{
+  "name": "prologic-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "seed": "python scripts/seed_admin.py",
+    "seed:db": "python -m db"
+  }
+}
